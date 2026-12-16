@@ -654,10 +654,11 @@
     ],
     "text": "執行以下程式碼，輸出的結果為何？\n\nprint(df.loc[\"Delta\", \"EPS\"], df[\"DivYield\"][\"Bolt\"])",
     "id": "44",
-    "answer": null,
+    "answer": 2,
     "code": "print(df.loc[\"Delta\", \"EPS\"], df[\"DivYield\"][\"Bolt\"])",
     "prompt": "執行以下程式碼，輸出的結果為何？",
-    "explanation": "原題引用共用資料或外部檔案，需取得原始定義才能驗證答案。"
+    "explanation": "正確答案為 C，輸出為 1 3.0。\ndf.loc[\"Delta\", \"EPS\"] 取得 Delta 的 EPS 值 1；df[\"DivYield\"][\"Bolt\"] 取得 Bolt 的殖利率值 3.0。print 以空格分隔兩個值。",
+    "answerSource": "confirmed"
   },
   {
     "unit": 3,
